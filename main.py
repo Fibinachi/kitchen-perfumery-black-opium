@@ -5,13 +5,13 @@ import os
 RECIPE = """Black Opium inspired, 30 g batch at 15%
 
 Concentrate 4.50 g
-Vanillin 0.90 g
-Coffee absolute 0.80 g
+Vanillin (vanilla) 0.90 g
+Coffee absolute (black coffee) 0.80 g
 Hexyl acetate (pear) 0.60 g
 Patchouli essential oil 0.55 g
 Virginia cedarwood essential oil 0.50 g
 Jasmine absolute 0.45 g
-Orange flower absolute 0.40 g
+Orange flower absolute (orange blossom) 0.40 g
 Pink pepper essential oil 0.30 g
 SDA 40B alcohol 25.50 g
 
